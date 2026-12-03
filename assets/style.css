@@ -587,3 +587,5 @@ body:has(#sticky.is-on) .avis{bottom:84px}
 
 /* Bloc devis : hauteur selon son contenu, pas de vide en bas de la carte. */
 .devis{align-self:start}
+.marques--3 ul{display:grid;grid-template-columns:repeat(3,1fr)}
+.marques--3 li{min-width:0;padding:0 10px}
