@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#184562">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="../fonts/roboto-var.woff2" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=202612031351">
+<link rel="stylesheet" href="../assets/style.css?v=202612031411">
 <!-- IwlCMP : consent defaults (doit précéder GTM). data-site-id à créer pour ce site. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -20,7 +20,7 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NTSQ5FQP');</script>
 <!-- End Google Tag Manager -->
 <script>document.documentElement.className+=' js';</script>
-<script src="../assets/config.js?v=202612031351"></script>
+<script src="../assets/config.js?v=202612031411"></script>
 <style>body{background:var(--sky-mist)}</style>
 </head>
 <body>
@@ -71,8 +71,9 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);
   if (t.suite) fill('[data-fill="suite"]', t.suite);
   if (lead) { fill('[data-fill="tel"]', lead.telephone || ''); fill('[data-fill="email"]', lead.email || ''); }
   var r = document.querySelector('[data-fill="retour"]'); if (r && t.retour) r.setAttribute('href', t.retour);
-  /* Conversion : un identifiant de lead unique sert de transaction_id à GTM. */
-  (window.dataLayer = window.dataLayer || []).push({event: 'lead_confirmed', page: 'merci-hors-zone', thematique: lead ? lead.thematique : '', lead_id: lead ? lead.id : '', zone: lead ? lead.zone : '', priorite: lead ? lead.priorite : ''});
+  /* Conversion : un identifiant de lead unique sert de transaction_id à GTM.
+     user_data (email, téléphone E.164) alimente les conversions améliorées Google Ads ; Google les hache avant envoi. */
+  (window.dataLayer = window.dataLayer || []).push({event: 'lead_confirmed', page: 'merci-hors-zone', thematique: lead ? lead.thematique : '', lead_id: lead ? lead.id : '', zone: lead ? lead.zone : '', priorite: lead ? lead.priorite : '', user_data: lead ? {email: lead.email || '', phone_number: lead.telephone_e164 || ''} : {}});
 })();
 </script>
 
@@ -87,6 +88,6 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);
     <p style="margin-top:18px">© <span id="annee">2026</span> MonChauffagistePrivé par Proxiserve</p>
   </div>
 </footer>
-<script src="../assets/app.js?v=202612031351" defer></script>
+<script src="../assets/app.js?v=202612031411" defer></script>
 </body>
 </html>
