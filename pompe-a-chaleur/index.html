@@ -10,7 +10,7 @@
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="../fonts/roboto-var.woff2" crossorigin>
 <link rel="preload" as="image" href="../img/hero-pac-1600.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/style.css?v=202612040941">
+<link rel="stylesheet" href="../assets/style.css?v=202612041436">
 <!-- IwlCMP : consent defaults (doit précéder GTM). data-site-id à créer pour ce site. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -22,7 +22,7 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NTSQ5FQP');</script>
 <!-- End Google Tag Manager -->
 <script>document.documentElement.className+=' js';</script>
-<script src="../assets/config.js?v=202612040941"></script>
+<script src="../assets/config.js?v=202612041436"></script>
 <script>
 /* Priorité du lead, transmise avec le payload (chaud / tiède / froid). */
 window.MCP_PRIORITE = function(r){
@@ -101,7 +101,17 @@ window.MCP_ETAPE = function(nom, r){
       <form id="q-form" novalidate data-source="LP Pompe à chaleur" data-thematique="pompe_a_chaleur">
         <div class="quiz__viewport" id="q-view">
 
-          <fieldset class="step is-active" data-step="statut">
+          <fieldset class="step is-active" data-step="chauffage">
+            <legend class="step__q" tabindex="-1">Vous vous chauffez aujourd'hui&hellip;</legend>
+            <p class="step__hint">Le montant des primes dépend de l'énergie que la pompe à chaleur remplace.</p>
+            <div class="opts opts--2">
+              <label class="opt"><input type="radio" name="chauffage" value="Fioul"><span class="opt__ico c-orange"><svg class="ico"><use href="../assets/icons.svg#i-fuel"/></svg></span><span class="opt__txt">Au fioul</span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>
+              <label class="opt"><input type="radio" name="chauffage" value="Gaz"><span class="opt__ico c-sky"><svg class="ico"><use href="../assets/icons.svg#i-flame"/></svg></span><span class="opt__txt">Au gaz</span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>
+              <label class="opt"><input type="radio" name="chauffage" value="Électrique"><span class="opt__ico c-red"><svg class="ico"><use href="../assets/icons.svg#i-bolt"/></svg></span><span class="opt__txt">À l'électrique</span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>
+              <label class="opt"><input type="radio" name="chauffage" value="Autre"><span class="opt__ico c-mist"><svg class="ico"><use href="../assets/icons.svg#i-thermo"/></svg></span><span class="opt__txt">Autre<small>bois, PAC, granulés</small></span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="step" data-step="statut">
             <legend class="step__q" tabindex="-1">Vous êtes&hellip;</legend>
             <p class="step__hint">Les aides sont réservées aux propriétaires.</p>
             <div class="opts">
@@ -119,16 +129,6 @@ window.MCP_ETAPE = function(nom, r){
             </div>
           </fieldset>
 
-          <fieldset class="step" data-step="chauffage">
-            <legend class="step__q" tabindex="-1">Vous vous chauffez aujourd'hui&hellip;</legend>
-            <p class="step__hint">Le montant des primes dépend de l'énergie que la pompe à chaleur remplace.</p>
-            <div class="opts opts--2">
-              <label class="opt"><input type="radio" name="chauffage" value="Fioul"><span class="opt__ico c-orange"><svg class="ico"><use href="../assets/icons.svg#i-fuel"/></svg></span><span class="opt__txt">Au fioul</span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>
-              <label class="opt"><input type="radio" name="chauffage" value="Gaz"><span class="opt__ico c-sky"><svg class="ico"><use href="../assets/icons.svg#i-flame"/></svg></span><span class="opt__txt">Au gaz</span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>
-              <label class="opt"><input type="radio" name="chauffage" value="Électrique"><span class="opt__ico c-red"><svg class="ico"><use href="../assets/icons.svg#i-bolt"/></svg></span><span class="opt__txt">À l'électrique</span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>
-              <label class="opt"><input type="radio" name="chauffage" value="Autre"><span class="opt__ico c-mist"><svg class="ico"><use href="../assets/icons.svg#i-thermo"/></svg></span><span class="opt__txt">Autre<small>bois, PAC, granulés</small></span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>
-            </div>
-          </fieldset>
 
           <fieldset class="step" data-step="annee">
             <legend class="step__q" tabindex="-1">Votre logement a&hellip;</legend>
@@ -319,6 +319,6 @@ window.MCP_ETAPE = function(nom, r){
   <span class="avis__txt"><b>Avis Vérifiés</b><span>6 411 avis sur 12 mois</span></span>
 </a>
 <div class="sticky" id="sticky"><a class="btn btn--red" href="#devis" data-go="sticky">Recevoir mon étude gratuite</a></div>
-<script src="../assets/app.js?v=202612040941" defer></script>
+<script src="../assets/app.js?v=202612041436" defer></script>
 </body>
 </html>
