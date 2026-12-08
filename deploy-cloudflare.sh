@@ -7,6 +7,7 @@ cd "$(dirname "$0")"
 ./bump.sh >/dev/null
 rm -rf dist && mkdir -p dist
 for d in pompe-a-chaleur simulateur-aides entretien-chaudiere depannage-chauffage chaudiere-gaz \
+         pompe-a-chaleur-meta chaudiere-gaz-meta \
          merci merci-hors-zone merci-non-eligible mentions-legales confidentialite; do
   mkdir -p "dist/$d" && cp "$d/index.html" "dist/$d/"
 done
