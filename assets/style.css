@@ -106,7 +106,7 @@ p{margin:0}
 .hero__inner{display:grid;gap:34px;padding:44px 20px 56px}
 .hero__copy h1{color:#fff;font-size:clamp(32px,5vw,52px);font-weight:700}
 .hero__copy h1 em{font-style:normal;color:#fff}
-.hero__copy h1 em.hl{background:var(--red);padding:0 .22em;border-radius:.22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero__copy h1 em.hl{white-space:nowrap;background:var(--red);padding:0 .22em;border-radius:.22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero__lead{margin-top:18px;font-size:clamp(17px,1.5vw,19.5px);line-height:1.5;color:rgba(255,255,255,.88);max-width:34em}
 .hero__ticks{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:10px}
 .hero__ticks li{display:flex;align-items:flex-start;gap:10px;font-size:16px;color:rgba(255,255,255,.92)}
