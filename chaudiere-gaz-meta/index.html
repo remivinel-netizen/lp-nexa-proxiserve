@@ -9,7 +9,7 @@
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="../fonts/roboto-var.woff2" crossorigin="">
 <link rel="preload" as="image" href="../img/hero-chaudiere-1600.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/style.css?v=202612111420">
+<link rel="stylesheet" href="../assets/style.css?v=202612111537">
 <!-- IwlCMP : consent defaults (doit précéder GTM). data-site-id à créer pour ce site. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -21,7 +21,7 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NTSQ5FQP');</script>
 <!-- End Google Tag Manager -->
 <script>document.documentElement.className+=' js';</script>
-<script src="../assets/config.js?v=202612111420"></script>
+<script src="../assets/config.js?v=202612111537"></script>
 <script>
 /* Priorité du lead, transmise avec le payload (chaud / tiède / froid). */
 window.MCP_PRIORITE = function(r){
@@ -29,7 +29,14 @@ window.MCP_PRIORITE = function(r){
   return 'tiède';
 };
 </script>
-</head>
+<style id="lp-meta-prix">
+/* LP Meta chaudière : prix mis en avant (rappel de la pub 02_CHAUDIERE_OFFRE_2990_A) */
+.prix{display:inline-flex;width:fit-content;justify-self:start;align-items:baseline;gap:10px;margin-top:26px;padding:12px 22px 14px;border-radius:16px;background:var(--red);box-shadow:0 10px 28px rgba(255,74,86,.35);line-height:1;color:#fff}
+.prix__kicker{font-size:17px;font-weight:500;color:#fff}
+.prix__val{font-size:42px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.prix__val small{font-size:15px;font-weight:600;letter-spacing:.04em;color:#fff;margin-left:6px}
+@media (max-width:899px){.hero--form-haut .prix{order:2;align-self:flex-start;margin-top:16px;padding:10px 18px 12px}.prix__kicker{font-size:15px}.prix__val{font-size:34px}.prix__val small{font-size:13px}}
+</style></head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NTSQ5FQP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
@@ -51,13 +58,9 @@ window.MCP_PRIORITE = function(r){
   <div class="hero__bg" aria-hidden="true"><picture><source type="image/webp" sizes="100vw" srcset="../img/hero-chaudiere-1600.webp 1600w, ../img/hero-chaudiere-1000.webp 1000w, ../img/hero-chaudiere-640.webp 640w"><img src="../img/hero-chaudiere-1600.jpg" alt="" fetchpriority="high" decoding="async"></picture></div>
   <div class="wrap hero__inner">
     <div class="hero__copy">
-      <h1 class="ent e1">Votre nouvelle chaudière gaz posée, <em>à partir de 2 990 € TTC</em></h1>
-      <p class="hero__lead ent e2">Jusqu'à 30 % de gaz en moins qu'avec une vieille chaudière. Elle est fournie, posée et mise en route par un technicien de votre agence.</p>
-      <ul class="hero__ticks ent e3">
-        <li><svg class="ico"><use href="../assets/icons.svg#i-check"></use></svg><span>Rappel, étude et devis gratuits, sans engagement</span></li>
-        <li><svg class="ico"><use href="../assets/icons.svg#i-check"></use></svg><span>Dépose de l'ancienne et mise en route comprises</span></li>
-        <li><svg class="ico"><use href="../assets/icons.svg#i-check"></use></svg><span>Posée sous 1 mois après votre accord</span></li>
-      </ul>
+      <h1 class="ent e1">Installez une chaudière neuve pour consommer jusqu'à 30 % de gaz en moins</h1>
+      <p class="hero__lead ent e2">Une chaudière de plus de quinze ans consomme souvent bien plus que nécessaire, et cela se voit sur la facture. Nous la remplaçons par un modèle récent, avec la dépose de l'ancienne et la mise en route comprises.</p><div class="prix ent e3"><span class="prix__kicker">Dès</span><span class="prix__val">2 990 €<small>TTC</small></span></div>
+      
       <div class="hero__stats ent e4">
         <div><b>PG</b><span>Professionnel du Gaz, qualification de l'installateur</span></div>
         <div><b>6</b><span>agences, Hauts-de-France et Grand Est</span></div>
@@ -69,8 +72,8 @@ window.MCP_PRIORITE = function(r){
     </div>
 
     <div class="quiz ent e5" id="devis">
-      <p class="quiz__title">Parlons de votre chaudière</p>
-      <p class="quiz__sub">Trois questions, puis vos coordonnées.</p>
+      
+      
       <a class="quiz__avis" href="https://www.avis-verifies.com/avis-clients/proxiserve.fr" target="_blank" rel="noopener" aria-label="Proxiserve : note 4,4 sur 5 sur Avis Vérifiés, ouvre la page des avis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg><b>4,4/5</b> sur Avis Vérifiés<span>6&nbsp;411 avis sur 12 mois</span></a>
       <div class="quiz__bar">
         <button type="button" class="qbtn" id="q-back" aria-label="Question précédente" hidden=""><svg class="ico"><use href="../assets/icons.svg#i-chev-l"></use></svg></button>
@@ -87,8 +90,8 @@ window.MCP_PRIORITE = function(r){
           
 
           <fieldset class="step is-active" data-step="etat">
-            <legend class="step__q" tabindex="-1">Comment va votre chaudière aujourd’hui ?</legend>
-            <p class="step__hint">Si elle est en panne, on vous rappelle en premier.</p>
+            <legend class="step__q" tabindex="-1">Quel est l'état de votre chaudière ?</legend>
+            
             <div class="opts">
               <label class="opt"><input type="radio" name="etat" value="En panne"><span class="opt__ico c-red"><svg class="ico"><use href="../assets/icons.svg#i-warn"></use></svg></span><span class="opt__txt">En panne<small>plus de chauffage ou d'eau chaude</small></span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></label>
               <label class="opt"><input type="radio" name="etat" value="Fonctionne mal"><span class="opt__ico c-orange"><svg class="ico"><use href="../assets/icons.svg#i-wrench"></use></svg></span><span class="opt__txt">Elle fonctionne, mais mal<small>pannes répétées, bruit, facture en hausse</small></span><span class="opt__radio"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></label>
@@ -191,7 +194,8 @@ window.MCP_PRIORITE = function(r){
   <span class="avis__txt"><b>Avis Vérifiés</b><span>6 411 avis sur 12 mois</span></span>
 </a>
 <div class="sticky" id="sticky"><a class="btn btn--red" href="#devis" data-go="sticky">Demander mon devis</a></div>
-<script src="../assets/app.js?v=202612111420" defer=""></script>
+<script src="../assets/app.js?v=202612111537" defer=""></script>
+
 
 
 
