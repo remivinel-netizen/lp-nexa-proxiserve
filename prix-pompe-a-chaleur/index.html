@@ -6,12 +6,12 @@
 <title>Prix pompe à chaleur air/eau posée : dès 11 237 € TTC | MonChauffagistePrivé</title>
 <meta name="description" content="Prix d'une pompe à chaleur air/eau Atlantic posée : à partir de 11 237 € TTC, matériel et forfait de pose compris. Prime CEE déduite du devis. Étude gratuite dans les Hauts-de-France et le Grand Est.">
 <meta name="robots" content="noindex, nofollow">
-<!-- BROUILLON : LP mot clé « prix pompe à chaleur ». Prix relevés le 22/12/2026 sur proxiserve.fr/monchauffagisteprive, à valider par Nexa avant mise en ligne d'une annonce. -->
+<!-- BROUILLON : LP mot clé « prix pompe à chaleur ». Prix relevés le 22/12/2026 sur proxiserve.fr/monchauffagisteprive, à valider par Nexa. Version janvier 2027 : sans MaPrimeRénov' (fin annoncée pour la PAC seule), prime CEE sans montant tant que le barème 2027 n'est pas publié au JO. -->
 <meta name="theme-color" content="#184562">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="../fonts/roboto-var.woff2" crossorigin>
 <link rel="preload" as="image" href="../img/hero-pac-1600.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/style.css?v=202612221045">
+<link rel="stylesheet" href="../assets/style.css?v=202612221049">
 <!-- IwlCMP : consent defaults (doit précéder GTM). data-site-id à créer pour ce site. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -23,7 +23,7 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NTSQ5FQP');</script>
 <!-- End Google Tag Manager -->
 <script>document.documentElement.className+=' js';</script>
-<script src="../assets/config.js?v=202612221045"></script>
+<script src="../assets/config.js?v=202612221049"></script>
 <script>
 /* Priorité du lead, transmise avec le payload (chaud / tiède / froid). */
 window.MCP_PRIORITE = function(r){
@@ -38,14 +38,9 @@ window.MCP_ETAPE = function(nom, r){
   if (nom !== 'identite') return;
   var t = document.getElementById('q-res'), d = document.getElementById('q-res-sub');
   if (!t || !d) return;
-  var ok = r.annee === 'Plus de 15 ans' && (r.chauffage === 'Fioul' || r.chauffage === 'Gaz');
-  t.textContent = ok
-    ? 'Votre logement remplit les conditions de la prime CEE et de MaPrimeRénov\'.'
-    : 'Votre projet peut ouvrir droit à des aides.';
-  d.hidden = ok;
-  d.textContent = ok
-    ? ''
-    : 'Le conseiller vérifie avec vous la prime CEE et MaPrimeRénov\', selon votre logement et vos revenus.';
+  t.textContent = 'Votre projet peut ouvrir droit à la prime CEE.';
+  d.hidden = false;
+  d.textContent = 'Le conseiller calcule votre prime avec vous, selon votre logement et vos revenus.';
 };
 </script>
 <style id="lp-prix">
@@ -55,9 +50,6 @@ window.MCP_ETAPE = function(nom, r){
 .gamme .card .pbig small{font-size:15px;font-weight:500;letter-spacing:0;margin-left:4px}
 .gamme .card--best{background:var(--green-pale)}
 .gamme__note{margin-top:22px;font-size:14px;color:var(--ink-3)}
-.rac{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:20px}
-.rac .big{font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--navy)}
-.rac del{color:var(--ink-3);font-size:18px}
 .hero__lead em.hl{font-style:normal;font-weight:700;color:#fff;white-space:nowrap;background:var(--red);padding:0 .22em;border-radius:.22em}
 </style>
 </head>
@@ -84,7 +76,7 @@ window.MCP_ETAPE = function(nom, r){
   <div class="wrap hero__inner">
     <div class="hero__copy">
       <h1 class="ent e1">Pompe à chaleur air/eau posée&nbsp;: à partir de <em class="hl">11&nbsp;237&nbsp;€ TTC</em>*</h1>
-      <p class="hero__lead ent e2">Exemple&nbsp;: l'Atlantic Alféa Excellia A.I.&nbsp;11, matériel et pose compris. Sur ce modèle, les aides peuvent aller <em class="hl">jusqu'à 10&nbsp;400&nbsp;€</em>.</p>
+      <p class="hero__lead ent e2">Exemple&nbsp;: l'Atlantic Alféa Excellia A.I.&nbsp;11, matériel et pose compris. La <em class="hl">prime CEE est déduite</em> directement de votre devis.</p>
       <ul class="hero__ticks ent e3">
         <li><svg class="ico"><use href="../assets/icons.svg#i-check"/></svg><span>TVA réduite à 5,5&nbsp;%</span></li>
         <li><svg class="ico"><use href="../assets/icons.svg#i-check"/></svg><span>Déplacement et main-d'œuvre compris</span></li>
@@ -159,8 +151,8 @@ window.MCP_ETAPE = function(nom, r){
           </fieldset>
 
           <fieldset class="step step--res" data-step="identite" data-kind="identite">
-            <legend class="step__q" tabindex="-1" id="q-res">Votre projet peut ouvrir droit à des aides.</legend>
-            <p class="step__hint" id="q-res-sub">Le conseiller vérifie avec vous la prime CEE et MaPrimeRénov', selon votre logement et vos revenus.</p>
+            <legend class="step__q" tabindex="-1" id="q-res">Votre projet peut ouvrir droit à la prime CEE.</legend>
+            <p class="step__hint" id="q-res-sub">Le conseiller calcule votre prime avec vous, selon votre logement et vos revenus.</p>
             <p class="step__secu"><svg class="ico"><use href="../assets/icons.svg#i-shield"/></svg>Vos coordonnées servent seulement au rappel pour votre projet.</p>
             <div class="group group--2">
               <div class="field"><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" type="text" autocomplete="given-name" autocapitalize="words" placeholder="Camille"></div>
@@ -220,17 +212,11 @@ window.MCP_ETAPE = function(nom, r){
 </section>
 
 <section class="sec sec--blocs" id="reste">
-  <div class="wrap split split--rev">
+  <div class="wrap">
     <div class="sec__head">
-      <h2>Les aides peuvent payer jusqu'à 90&nbsp;% de votre pompe à chaleur</h2>
-      <p>Sur notre exemple, il ne vous reste alors que&nbsp;:</p>
-      <div class="rac"><span class="big">1&nbsp;124&nbsp;€</span><del>11&nbsp;237&nbsp;€</del></div>
-      <p style="margin-top:16px">Cas le plus favorable, pour un foyer aux revenus très modestes. Le conseiller calcule votre montant avec vous, gratuitement.</p>
+      <h2>Combien vous rapporte la prime CEE&nbsp;?</h2>
+      <p>Son montant dépend de vos revenus et de votre logement. Vous ne l'avancez pas&nbsp;: elle est retirée du prix. Le conseiller la calcule avec vous, gratuitement.</p>
       <div class="cta-line"><a class="btn btn--red" href="#devis" data-go="reste">Calculer mon reste à charge</a></div>
-    </div>
-    <div class="spec spec--1">
-      <div><b>MaPrimeRénov'</b><span>Demandée avec vous, versée par l'État après les travaux.</span></div>
-      <div><b>Prime CEE</b><span>Déduite directement sur le devis.</span></div>
     </div>
   </div>
 </section>
@@ -307,7 +293,7 @@ window.MCP_ETAPE = function(nom, r){
     </a>
     <a class="renov" href="https://france-renov.gouv.fr" target="_blank" rel="noopener"><img src="../img/bandeau-france-renov.png" alt="Avant de vous engager, le service public vous informe gratuitement pour préparer et sécuriser votre projet : france-renov.gouv.fr" width="1401" height="301" loading="lazy"></a>
     <p>* Exemples de prix TTC, TVA réduite à 5,5&nbsp;%, relevés le 22&nbsp;décembre 2026 sur proxiserve.fr/monchauffagisteprive. Atlantic Alféa Excellia A.I.&nbsp;11&nbsp;: 6&nbsp;684,69&nbsp;€ pour la pompe à chaleur et forfait d'installation à partir de 4&nbsp;552,33&nbsp;€, soit 11&nbsp;237,02&nbsp;€. Alféa Excellia A.I.&nbsp;14&nbsp;: 12&nbsp;083,86&nbsp;€. Alféa Excellia HP A.I.&nbsp;16&nbsp;: 12&nbsp;789,16&nbsp;€. Le forfait d'installation s'applique uniquement si la nouvelle installation est identique à l'installation existante (même volume, même position et même emplacement dans la pièce). Dans le cas contraire, des frais supplémentaires sont facturés. Le prix définitif figure sur le devis établi après l'étude.</p>
-    <p>Jusqu'à 10&nbsp;400&nbsp;€&nbsp;: montant d'aides affiché sur proxiserve.fr/monchauffagisteprive pour ce modèle. Il correspond au cumul des aides avant écrêtement pour un ménage dont les revenus sont classés très modestes, habitant dans la zone climatique H1 et dans une maison de plus de 130&nbsp;m² de surface chauffée. Le reste à charge client doit au minimum être égal à 10&nbsp;% du prix total avant déduction des aides, soit 1&nbsp;123,70&nbsp;€ pour l'Alféa Excellia A.I.&nbsp;11. MaPrimeRénov' est versée après les travaux. La prime CEE est déduite du devis. Barèmes susceptibles d'évoluer en janvier 2027.</p>
+    <p>Prime CEE (certificats d'économies d'énergie)&nbsp;: montant selon les revenus du foyer et le logement, d'après le barème en vigueur à la signature du devis. Elle est déduite du devis.</p>
     <p class="foot__legal">MonChauffagistePrivé est le service aux particuliers de Proxiserve, SA au capital de 24 540 956 €, 155-159 rue Anatole France, 92300 Levallois-Perret, RCS Nanterre 334 873 726, qualifiée RGE Qualibat (numéro de certificat de l'agence sur le devis). Les visites et installations sont réalisées par les agences Proxiserve des Hauts-de-France et du Grand Est.</p>
     <nav aria-label="Informations légales"><a href="../mentions-legales/">Mentions légales</a><a href="../confidentialite/">Politique de confidentialité</a></nav>
     <p style="margin-top:18px">© <span id="annee">2026</span> MonChauffagistePrivé par Proxiserve</p>
@@ -319,6 +305,6 @@ window.MCP_ETAPE = function(nom, r){
   <span class="avis__txt"><b>Avis Vérifiés</b><span>6 411 avis sur 12 mois</span></span>
 </a>
 <div class="sticky" id="sticky"><a class="btn btn--red" href="#devis" data-go="sticky">Recevoir mon étude gratuite</a></div>
-<script src="../assets/app.js?v=202612221045" defer></script>
+<script src="../assets/app.js?v=202612221049" defer></script>
 </body>
 </html>
