@@ -94,9 +94,9 @@ window.MCP_ETAPE = function(nom, r){
       <a class="quiz__avis" href="https://www.avis-verifies.com/avis-clients/proxiserve.fr" target="_blank" rel="noopener" aria-label="Proxiserve : note 4,4 sur 5 sur Avis Vérifiés, ouvre la page des avis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><b>4,4/5</b> sur Avis Vérifiés<span>6&nbsp;411 avis sur 12 mois</span></a>
       <div class="quiz__bar">
         <button type="button" class="qbtn" id="q-back" aria-label="Question précédente" hidden><svg class="ico"><use href="../assets/icons.svg#i-chev-l"/></svg></button>
-        <div class="segs" id="q-segs" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        <div class="segs" id="q-segs" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
         <span class="quiz__count" id="q-count">≈ 1 min</span>
-        <span class="sr" id="q-progres" aria-live="polite">Étape 1 sur 5</span>
+        <span class="sr" id="q-progres" aria-live="polite">Étape 1 sur 6</span>
       </div>
 
       <form id="q-form" novalidate data-source="LP Pompe à chaleur" data-thematique="pompe_a_chaleur">
@@ -156,11 +156,20 @@ window.MCP_ETAPE = function(nom, r){
               <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="camille.martin@gmail.com"></div>
               <div class="field"><label for="f-tel">Téléphone</label><div class="tel"><span class="cc">+33</span><input id="f-tel" name="telephone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="06 12 34 56 78" maxlength="20"></div></div>
             </div>
+            <p class="note" id="q-id-note" aria-live="polite"></p>
+            <div class="step__actions"><button type="button" class="btn btn--navy" data-next>Continuer</button></div>
+          </fieldset>
+
+          <!-- Consentement sur un écran à part, après les coordonnées (22 décembre 2026) :
+               l'écran des coordonnées s'allège, et la dernière action tient en une case et un bouton. -->
+          <fieldset class="step" data-step="consentement" data-kind="consentement">
+            <legend class="step__q" tabindex="-1">Un conseiller Proxiserve peut-il vous rappeler&nbsp;?</legend>
+            <p class="step__hint">Il vérifie votre logement, votre chauffage actuel et vos attentes, puis vous propose un créneau de visite. Le rappel, l'étude et le devis sont gratuits.</p>
             <label class="consent" id="q-consent-box">
               <span class="switch"><input type="checkbox" id="f-consent" name="consentement" value="oui"><span></span></span>
               <p id="q-consent-text">J'accepte d'être recontacté par Proxiserve pour l'étude de mon projet de pompe à chaleur.</p>
             </label>
-            <p class="note" id="q-id-note" aria-live="polite"></p>
+            <p class="note" id="q-consent-note" aria-live="polite"></p>
             <div class="step__actions"><button type="submit" class="btn btn--red btn--lg" id="q-send">Recevoir mon étude gratuite</button></div>
           </fieldset>
 

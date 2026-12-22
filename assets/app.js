@@ -263,9 +263,16 @@
       }
       var telGood = phoneOk(phoneDigits(val('telephone'))); bad(form.elements.telephone, !telGood);
       if (!telGood && ok) { msg = 'Ce numéro ne semble pas valide. Il doit compter 10 chiffres.'; ok = false; }
-      if (ok && !form.elements.consentement.checked) { $('#q-consent-box').classList.add('is-bad'); msg = 'Autorisez le contact pour qu’un conseiller puisse vous rappeler.'; ok = false; }
+      /* La case n'est vérifiée ici que si elle est sur cet écran : la page PAC
+         la place sur un écran à part (data-kind="consentement"). */
+      var caseIci = form.elements.consentement && st.contains(form.elements.consentement);
+      if (ok && caseIci && !form.elements.consentement.checked) { $('#q-consent-box').classList.add('is-bad'); msg = 'Autorisez le contact pour qu’un conseiller puisse vous rappeler.'; ok = false; }
       if (!ok) note('q-id-note', msg, true);
       return ok;
+    }
+    if (kind === 'consentement'){
+      if (!form.elements.consentement.checked) { $('#q-consent-box').classList.add('is-bad'); note('q-consent-note', 'Autorisez le contact pour qu’un conseiller puisse vous rappeler.', true); return false; }
+      return true;
     }
     return true;
   }
@@ -343,7 +350,7 @@
     if (t.name === 'email') suggestMail(t.value);
   });
   if (form.elements.consentement) form.elements.consentement.addEventListener('change', function(){
-    $('#q-consent-box').classList.remove('is-bad'); note('q-id-note', '');
+    $('#q-consent-box').classList.remove('is-bad'); note('q-id-note', ''); note('q-consent-note', '');
     if (this.checked && !state.consentAt) state.consentAt = new Date().toISOString();
   });
   var FIX = {'gmial.com':'gmail.com','gmal.com':'gmail.com','gmail.fr':'gmail.com','gmai.com':'gmail.com','gnail.com':'gmail.com','gmail.co':'gmail.com','hotmial.com':'hotmail.com','hotmal.fr':'hotmail.fr','yahou.fr':'yahoo.fr','yaho.fr':'yahoo.fr','orange.f':'orange.fr','ornage.fr':'orange.fr','wanado.fr':'wanadoo.fr','free.f':'free.fr','sfr.f':'sfr.fr','laposte.fr':'laposte.net','outlok.fr':'outlook.fr'};
@@ -447,7 +454,9 @@
       finish(data);
     }).catch(function(){
       btn.disabled = false; btn.innerHTML = label;
-      note('q-id-note', 'L’envoi n’a pas abouti. Vérifiez votre connexion puis réessayez.', true);
+      /* le message s'affiche sur l'écran en cours, coordonnées ou consentement */
+      var n = steps[cur].querySelector('.note');
+      note(n ? n.id : 'q-id-note', 'L’envoi n’a pas abouti. Vérifiez votre connexion puis réessayez.', true);
     });
   }
   function finish(data){
