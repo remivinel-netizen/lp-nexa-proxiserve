@@ -271,7 +271,7 @@
       return ok;
     }
     if (kind === 'consentement'){
-      if (!form.elements.consentement.checked) { $('#q-consent-box').classList.add('is-bad'); note('q-consent-note', 'Autorisez le contact pour qu’un conseiller puisse vous rappeler.', true); return false; }
+      if (!form.elements.consentement.checked) { $('#q-consent-box').classList.add('is-bad'); note('q-consent-note', 'Cochez la case pour recevoir votre étude gratuite.', true); return false; }
       return true;
     }
     return true;
