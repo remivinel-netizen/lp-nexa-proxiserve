@@ -590,5 +590,7 @@ body:has(#sticky.is-on) .avis{bottom:84px}
 
 /* Bloc devis : hauteur selon son contenu, pas de vide en bas de la carte. */
 .devis{align-self:start}
+/* Ordinateur : le bloc devis se cale à droite, aligné sur le formulaire du haut. */
+@media (min-width:900px){.split:not(.split--rev) > .devis{justify-self:end;width:100%}}
 .marques--3 ul{display:grid;grid-template-columns:repeat(3,1fr)}
 .marques--3 li{min-width:0;padding:0 10px}
